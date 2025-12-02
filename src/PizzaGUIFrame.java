@@ -172,12 +172,12 @@ public class PizzaGUIFrame extends JFrame {
         //Print receipt
         orderTA.setText(
         "=======================================================================================" + "\n" +
-        crustSize.substring(0, crustSize.length() - 8) + " " + crust + "\n" + "                          " + String.format("%.2f", crustCost) + "\n" +
-        toppings + "\n" + "                          " +  String.format("%.2f", toppingCost) + "\n" + "\n" +
-        "Sub-total:        " + String.format("%.2f", preTax) + "\n" +
-        "Tax:                  " + String.format("%.2f", tax) + "\n" +
+        crustSize.substring(0, crustSize.length() - 8) + " " + crust + "\n" + "                          $" + String.format("%.2f", crustCost) + "\n" +
+        toppings + "\n" + "                          $" +  String.format("%.2f", toppingCost) + "\n" + "\n" +
+        "Sub-total:        $" + String.format("%.2f", preTax) + "\n" +
+        "Tax:                  $" + String.format("%.2f", tax) + "\n" +
         "--------------------------------------------------------------------------------------------------------------------------------------------------------" + "\n" +
-        "Total:               " + String.format("%.2f", orderTotal) + "\n" +
+        "Total:               $" + String.format("%.2f", orderTotal) + "\n" +
         "======================================================================================="
         );
     }
